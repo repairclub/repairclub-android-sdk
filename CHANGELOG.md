@@ -7,6 +7,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [1.6.30] - 2026-12-22
+### Added
+- Handling of EV placeholder VINs, alternet request paths
+
+### Fixed
+- Fixes logging issues
+- Fixes H99b buf
+
+---
+
 ## [1.6.29] - 2026-12-04
 
 ### Fixed
